@@ -1068,7 +1068,7 @@ transition: var(--transition-fast);
 
         .mobile-sub-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 32px;
         }
 
@@ -1609,7 +1609,7 @@ transition: var(--transition-fast);
                 </div>
 
                 <div class="status-badge">
-                    <span class="status-dot"></span> Available for Game Dev & 3D Artist Roles
+                    <span class="status-dot"></span> Available for Game Dev Roles & Internships
                 </div>
 
                 <!-- Clean Punchy Headline -->
@@ -1646,14 +1646,14 @@ transition: var(--transition-fast);
                         <div class="stat-label">Published Titles</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-icon"><i class="fa-brands fa-steam"></i></div>
-                        <div class="stat-number">Steam</div>
-                        <div class="stat-label">Next Fest Oct '26</div>
+                        <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="stat-number">Contract</div>
+                        <div class="stat-label">Dev @ Hitflow Games</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                        <div class="stat-number">5+ Yrs</div>
-                        <div class="stat-label">Game Development</div>
+                        <div class="stat-icon"><i class="fa-brands fa-steam"></i></div>
+                        <div class="stat-number">Steam</div>
+                        <div class="stat-label">Next Fest & Deep Jam</div>
                     </div>
                     <div class="stat-card">
                         <div class="stat-icon"><i class="fa-brands fa-unity"></i></div>
@@ -1765,20 +1765,22 @@ transition: var(--transition-fast);
                             <span class="tag-chip"><i class="fa-brands fa-unity"></i> Unity Mirror</span>
                             <span class="tag-chip">Multiplayer</span>
                             <span class="tag-chip">Hide and Seek</span>
-                            <span class="tag-chip"><i class="fa-brands fa-steam"></i> Next Fest Oct 2026</span>
+                            <span class="tag-chip"><i class="fa-brands fa-steam"></i> Steam Next Fest</span>
+                            <span class="tag-chip"><i class="fa-solid fa-trophy"></i> Deep Jam 2026</span>
+                            <span class="tag-chip"><i class="fa-solid fa-handshake"></i> Publisher: ISOLERIS</span>
                         </div>
                     </div>
                     <p class="game-summary">
-                        A chaotic asymmetrical hide-and-seek game where players track down and eliminate the monster, featuring a playable demo for the upcoming Steam Next Fest (October 2026).
+                        A chaotic asymmetrical hide-and-seek game where players track down and eliminate the monster. Officially selected for <strong>Deep Jam 2026</strong>, participated in <strong>Steam Next Fest</strong>, and partnered with publisher <strong>ISOLERIS</strong> for marketing and distribution.
                     </p>
                     <div class="achievements-box">
                         <div class="achievement-item">
                             <i class="fa-solid fa-circle-check"></i>
-                            <div><strong>Key Achievement:</strong> Developed a fully playable, networked demo from scratch in just 3 intensive weeks.</div>
+                            <div><strong>Key Achievement:</strong> Built a networked asymmetrical demo from scratch in 3 weeks, selected for Deep Jam 2026 and securing a publisher partnership with ISOLERIS.</div>
                         </div>
                         <div class="achievement-item">
                             <i class="fa-solid fa-lightbulb"></i>
-                            <div><strong>What I Learned:</strong> Rapidly releasing a playable demo under tight deadlines, iteratively balancing gameplay through extensive testing, and systematic debugging.</div>
+                            <div><strong>What I Learned:</strong> Rapid multiplayer netcode deployment with Unity Mirror, balancing asymmetrical competitive loops, and managing live publisher communications.</div>
                         </div>
                     </div>
                     <a href="https://store.steampowered.com/app/5075910/MEDUSUS_Demo/" target="_blank" class="btn btn-steam" style="margin-top: 20px; padding: 10px 22px; font-size: 0.9rem;">
@@ -1897,6 +1899,36 @@ transition: var(--transition-fast);
                         </div>
                     </div>
                     <p style="margin-top: 14px;">A classic hypercasual game where players collect stickmen teammates to navigate dynamic obstacles and compete on global leaderboards.</p>
+                </div>
+
+                <!-- Mobile 4: Venti (AI-Powered Mobile Application) -->
+                <div class="mobile-card reveal">
+                    <div class="title-with-icon" style="margin-bottom: 14px;">
+                        <div class="game-icon-badge">
+                            <img src="src/Venti/icon.png" alt="Venti Icon" loading="eager">
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.35rem; margin-bottom: 2px;">Venti</h4>
+                            <div class="tags-list">
+                                <span class="tag-chip"><i class="fa-solid fa-brain"></i> Cloud AI</span>
+                                <span class="tag-chip">Pattern Recognition</span>
+                                <span class="tag-chip"><i class="fa-brands fa-google-play"></i> Google Play</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="media-container-group">
+                        <div class="mobile-video-container" style="position: relative; cursor: pointer;" onclick="openLightbox(['src/Venti/1.png', 'src/Venti/2.png', 'src/Venti/3.png', 'src/Venti/4.png', 'src/Venti/5.png', 'src/Venti/8.png'], 0, 'Venti - AI Pattern Recognition')">
+                            <img src="src/Venti/1.png" alt="Venti Preview" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="thumbnails-row" style="margin-top: 10px;">
+                            <button class="thumb-btn portrait" onclick="openLightbox(['src/Venti/1.png', 'src/Venti/2.png', 'src/Venti/3.png', 'src/Venti/4.png', 'src/Venti/5.png', 'src/Venti/8.png'], 0, 'Venti - AI Pattern Recognition')"><img src="src/Venti/1.png" alt="Thumb" loading="eager"></button>
+                            <button class="thumb-btn portrait" onclick="openLightbox(['src/Venti/1.png', 'src/Venti/2.png', 'src/Venti/3.png', 'src/Venti/4.png', 'src/Venti/5.png', 'src/Venti/8.png'], 1, 'Venti - Discovery Mode')"><img src="src/Venti/2.png" alt="Thumb" loading="eager"></button>
+                            <button class="thumb-btn portrait" onclick="openLightbox(['src/Venti/1.png', 'src/Venti/2.png', 'src/Venti/3.png', 'src/Venti/4.png', 'src/Venti/5.png', 'src/Venti/8.png'], 2, 'Venti - Profiles')"><img src="src/Venti/3.png" alt="Thumb" loading="eager"></button>
+                            <button class="thumb-btn portrait" onclick="openLightbox(['src/Venti/1.png', 'src/Venti/2.png', 'src/Venti/3.png', 'src/Venti/4.png', 'src/Venti/5.png', 'src/Venti/8.png'], 3, 'Venti - Matching')"><img src="src/Venti/4.png" alt="Thumb" loading="eager"></button>
+                            <button class="thumb-btn portrait" onclick="openLightbox(['src/Venti/1.png', 'src/Venti/2.png', 'src/Venti/3.png', 'src/Venti/4.png', 'src/Venti/5.png', 'src/Venti/8.png'], 4, 'Venti - Collectibles')"><img src="src/Venti/5.png" alt="Thumb" loading="eager"></button>
+                        </div>
+                    </div>
+                    <p style="margin-top: 14px;">An AI-driven mobile application integrating Alibaba Cloud Computer Vision & Pattern Recognition API to analyze user photo inputs and match them with gamified collection profiles.</p>
                 </div>
             </div>
         </section>
